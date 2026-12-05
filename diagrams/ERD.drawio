@@ -1,0 +1,232 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36">
+  <diagram id="er-series-tracker" name="Page-1">
+    <mxGraphModel dx="1704" dy="2695" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tbl_roles" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;roles&lt;br&gt;(Роли пользователей)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="1099" y="-545" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_roles" parent="tbl_roles" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;code&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;name&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_users" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;users&lt;br&gt;(Пользователи)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="140" x="915" y="-564" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_users" parent="tbl_users" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;username&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;email&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;password_hash&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;role_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;is_blocked&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;created_at&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="116" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_age_ratings" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;age_ratings&lt;br&gt;(Возрастные огр.)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="660" y="-376.25" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_age_ratings" parent="tbl_age_ratings" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;code&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;min_age&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_series" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;series&lt;br&gt;(Сериалы)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="225" width="140" x="660" y="-660" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_series" parent="tbl_series" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;title&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;description&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;release_date&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;is_hidden&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;episodes_count&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;age_rating_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;created_by&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;created_at&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;updated_by&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;updated_at&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="181" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_user_watch" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;user_series_watch_statuses&lt;/font&gt;" vertex="1">
+          <mxGeometry height="125" width="140" x="915" y="-902.5" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_user_watch" parent="tbl_user_watch" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;series_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;user_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;watch_status_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;created_at&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="81" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_watch_statuses" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;watch_statuses&lt;br&gt;(Статусы просмотра)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="1119" y="-860" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_watch_statuses" parent="tbl_watch_statuses" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;code&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;name&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_user_ratings" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;user_series_ratings&lt;/font&gt;" vertex="1">
+          <mxGeometry height="125" width="140" x="915" y="-725" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_user_ratings" parent="tbl_user_ratings" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;series_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;user_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;score&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;created_at&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="81" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_series_genres" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;series_genres&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="140" x="915" y="-345" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_series_genres" parent="tbl_series_genres" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;series_id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;genre_id&lt;/u&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_genres" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;genres&lt;br&gt;(Жанры)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="140" x="1100" y="-360" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_genres" parent="tbl_genres" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;name&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_series_countries" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;series_countries&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="140" x="915" y="-221.25" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_series_countries" parent="tbl_series_countries" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;series_id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;country_id&lt;/u&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_countries" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;countries&lt;br&gt;(Страны выпуска)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="1099" y="-224" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_countries" parent="tbl_countries" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;name&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;iso_code&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_series_platforms" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;series_platforms&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="140" x="915" y="-105" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_series_platforms" parent="tbl_series_platforms" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;series_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;platform_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;url&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="71" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_platforms" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;platforms&lt;br&gt;(Платформы)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="1099" y="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_platforms" parent="tbl_platforms" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;name&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;url&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_release_statuses" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;release_statuses&lt;br&gt;(Статусы выхода)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="215" y="-455" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_release_statuses" parent="tbl_release_statuses" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;code&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;name&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_series_rel_statuses" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;series_release_statuses&lt;/font&gt;" vertex="1">
+          <mxGeometry height="125" width="140" x="425" y="-462.5" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_series_rel_statuses" parent="tbl_series_rel_statuses" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;series_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;release_status_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;effective_date&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;created_at&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="81" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_relations" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;relations&lt;br&gt;(Отношения)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="140" x="215" y="-277.5" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_relations" parent="tbl_relations" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;code&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_series_relations" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;series_relations&lt;/font&gt;" vertex="1">
+          <mxGeometry height="125" width="140" x="425" y="-292.5" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_series_relations" parent="tbl_series_relations" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;series_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;related_series_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;relation_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;created_at&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="81" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_series_credits" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;series_credits&lt;/font&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="425" y="-672.5" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_series_credits" parent="tbl_series_credits" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;series_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;person_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;credit_role_id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;character_name&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;billing_order&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="96" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_persons" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;persons&lt;br&gt;(Люди)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="215" y="-735" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_persons" parent="tbl_persons" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;full_name&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;birth_date&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_credit_roles" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;credit_roles&lt;br&gt;(Роли съём. группы)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="215" y="-602.5" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_credit_roles" parent="tbl_credit_roles" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;code&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;name&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_roles_users" edge="1" parent="1" source="attr_roles" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=-0.002;exitY=0.197;exitDx=0;exitDy=0;entryX=1.003;entryY=0.637;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryPerimeter=0;exitPerimeter=0;" target="attr_users">
+          <mxGeometry relative="1" x="0.0118" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_users_ratings" edge="1" parent="1" source="attr_users" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.996;exitY=0.139;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;exitPerimeter=0;" target="attr_user_ratings">
+          <mxGeometry relative="1" x="0.0026" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_series_watch" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.005;entryY=0.333;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryPerimeter=0;" target="attr_user_watch">
+          <mxGeometry relative="1" x="0.0063" as="geometry">
+            <mxPoint x="800" y="-600" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_series_ratings" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.006;entryY=0.363;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryPerimeter=0;" target="attr_user_ratings">
+          <mxGeometry relative="1" x="0.0037" as="geometry">
+            <mxPoint x="800" y="-600" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_age_series" edge="1" parent="1" source="attr_age_ratings" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.004;entryY=0.554;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryPerimeter=0;" target="attr_series">
+          <mxGeometry relative="1" x="-0.0023" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_series_genres" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;" target="attr_series_genres">
+          <mxGeometry relative="1" x="-0.005" as="geometry">
+            <mxPoint x="800" y="-600" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_genres_bridge" edge="1" parent="1" source="attr_genres" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;" target="attr_series_genres">
+          <mxGeometry relative="1" x="-0.0028" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_series_countries" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;" target="attr_series_countries">
+          <mxGeometry relative="1" x="-0.0018" as="geometry">
+            <mxPoint x="799.86" y="-600" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_countries_bridge" edge="1" parent="1" source="attr_countries" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;" target="tbl_series_countries">
+          <mxGeometry relative="1" x="0.0025" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_series_platforms" edge="1" parent="1" source="attr_series" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.001;exitY=0.09;exitDx=0;exitDy=0;entryX=0.001;entryY=0.381;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryPerimeter=0;exitPerimeter=0;" target="attr_series_platforms">
+          <mxGeometry relative="1" x="-0.0008" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_platforms_bridge" edge="1" parent="1" source="attr_platforms" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1.006;entryY=0.636;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryPerimeter=0;" target="attr_series_platforms">
+          <mxGeometry relative="1" x="0.0096" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_release_statuses_bridge" edge="1" parent="1" source="tbl_release_statuses" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.001;entryY=0.541;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryPerimeter=0;" target="attr_series_rel_statuses">
+          <mxGeometry relative="1" x="0.0002" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_series_rel_statuses" edge="1" parent="1" source="attr_series" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=-0.003;exitY=0.085;exitDx=0;exitDy=0;entryX=1.002;entryY=0.344;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryPerimeter=0;exitPerimeter=0;" target="attr_series_rel_statuses">
+          <mxGeometry relative="1" x="0.0011" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_relations_bridge" edge="1" parent="1" source="tbl_relations" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;" target="attr_series_relations">
+          <mxGeometry relative="1" x="-0.0059" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_series_relations" edge="1" parent="1" source="attr_series" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=-0.003;exitY=0.081;exitDx=0;exitDy=0;entryX=1.005;entryY=0.362;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;exitPerimeter=0;entryPerimeter=0;" target="attr_series_relations">
+          <mxGeometry relative="1" x="-0.021" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_series_credits" edge="1" parent="1" source="attr_series" style="shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;exitX=-0.003;exitY=0.083;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;entryX=0.995;entryY=0.296;entryDx=0;entryDy=0;entryPerimeter=0;" target="attr_series_credits">
+          <mxGeometry relative="1" x="-0.0021" as="geometry">
+            <mxPoint x="680" y="-600" as="sourcePoint" />
+            <mxPoint x="590" y="-830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_persons_credits" edge="1" parent="1" source="attr_persons" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.997;exitY=0.166;exitDx=0;exitDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryX=-0.003;entryY=0.446;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" target="attr_series_credits">
+          <mxGeometry relative="1" x="0.0078" as="geometry">
+            <mxPoint x="695" y="-0.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_credit_roles_credits" edge="1" parent="1" source="attr_credit_roles" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.001;entryY=0.599;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryPerimeter=0;" target="attr_series_credits">
+          <mxGeometry relative="1" x="0.0019" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_users_watch" edge="1" parent="1" source="attr_users" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;exitX=1.002;exitY=0.132;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.994;entryY=0.546;entryDx=0;entryDy=0;entryPerimeter=0;" target="attr_user_watch">
+          <mxGeometry relative="1" x="-0.0043" as="geometry">
+            <mxPoint x="1117.5" y="-763.75" as="sourcePoint" />
+            <mxPoint x="1162.5" y="-819.7500000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_watch_statuses" edge="1" parent="1" source="attr_watch_statuses" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=-0.01;exitY=0.217;exitDx=0;exitDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;entryX=1.006;entryY=0.707;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" target="attr_user_watch">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <mxPoint x="637.5" y="-833.75" as="sourcePoint" />
+            <mxPoint x="1162.5" y="-799" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AyZhGED2OaEPN1lFbqAg-19" edge="1" parent="1" source="attr_users" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.614;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERone;endFill=0;entryPerimeter=0;exitX=-0.004;exitY=0.136;exitDx=0;exitDy=0;exitPerimeter=0;" target="attr_series">
+          <mxGeometry relative="1" x="0.2959" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1390" y="-590" as="sourcePoint" />
+            <mxPoint x="1505" y="-219" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AyZhGED2OaEPN1lFbqAg-20" edge="1" parent="1" source="attr_users" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.998;entryY=0.809;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERone;endFill=0;entryPerimeter=0;exitX=-0.004;exitY=0.135;exitDx=0;exitDy=0;exitPerimeter=0;" target="attr_series">
+          <mxGeometry relative="1" x="0.2984" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="-504.3" />
+              <mxPoint x="870" y="-469.6" />
+            </Array>
+            <mxPoint x="934" y="-459" as="sourcePoint" />
+            <mxPoint x="820" y="-460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AyZhGED2OaEPN1lFbqAg-21" edge="1" parent="1" source="attr_series" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=-0.003;exitY=0.082;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=1;exitPerimeter=0;" target="attr_series_relations">
+          <mxGeometry relative="1" x="0.5111" as="geometry">
+            <mxPoint x="865" y="-130" as="sourcePoint" />
+            <mxPoint x="770" y="241" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
