@@ -6,14 +6,16 @@ SELECT
     ws.name AS watch_status,
     usws.created_at AS status_updated_at,
     usr.score AS user_score,
-    rel.code AS relation_type,
+    CASE 
+	    WHEN rel_s.id IS NOT NULL THEN rel.code 
+    END AS relation_type,
     rel_s.title AS related_series_title
 FROM series_tracker.user_series_watch_statuses usws
-JOIN series_tracker.users u
+INNER JOIN series_tracker.users u
     ON u.id = usws.user_id
-JOIN series_tracker.series s
+INNER JOIN series_tracker.series s
     ON s.id = usws.series_id
-JOIN series_tracker.watch_statuses ws
+INNER JOIN series_tracker.watch_statuses ws
     ON ws.id = usws.watch_status_id
 LEFT JOIN series_tracker.user_series_ratings usr
     ON usr.series_id = usws.series_id

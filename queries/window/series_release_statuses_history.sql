@@ -17,8 +17,8 @@ SELECT
         ORDER BY srs.effective_date, srs.id
     ) AS days_since_prev_status
 FROM series_tracker.series_release_statuses srs
-JOIN series_tracker.series s
+INNER JOIN series_tracker.series s
     ON s.id = srs.series_id
-JOIN series_tracker.release_statuses rs
+INNER JOIN series_tracker.release_statuses rs
     ON rs.id = srs.release_status_id
 ORDER BY s.id, srs.effective_date, srs.id;

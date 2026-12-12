@@ -1,7 +1,11 @@
-CREATE INDEX idx_srs_series_date ON series_tracker.series_release_statuses (series_id, effective_date DESC, created_at DESC, id DESC);
+DROP INDEX IF EXISTS series_tracker.idx_srs_series_date;
+DROP INDEX IF EXISTS series_tracker.idx_usr_series_id;
+DROP INDEX IF EXISTS series_tracker.idx_series_not_hidden;
+CREATE INDEX idx_srs_series_date ON series_tracker.series_release_statuses (series_id, effective_date DESC) INCLUDE (release_status_id);
 CREATE INDEX idx_usr_series_id ON series_tracker.user_series_ratings (series_id) INCLUDE (score);
 CREATE INDEX idx_series_not_hidden ON series_tracker.series (id) INCLUDE (title, release_date) WHERE is_hidden = false;
 
+-- name: Сериалы с оценками пользователями и текущим статусом
 EXPLAIN ANALYZE WITH latest_release_status AS (
     SELECT DISTINCT ON (srs.series_id)
         srs.series_id,
@@ -11,7 +15,7 @@ EXPLAIN ANALYZE WITH latest_release_status AS (
     FROM series_tracker.series_release_statuses srs
     JOIN series_tracker.release_statuses rs
         ON rs.id = srs.release_status_id
-    ORDER BY srs.series_id, srs.effective_date DESC, srs.created_at DESC, srs.id DESC
+    ORDER BY srs.series_id, srs.effective_date DESC
 ),
 series_rating_stats AS (
     SELECT

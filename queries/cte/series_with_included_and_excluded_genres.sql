@@ -28,7 +28,7 @@ SELECT
     s.release_date,
     sga.genres_list
 FROM series_tracker.series s
-JOIN included_series inc
+INNER JOIN included_series inc
     ON inc.series_id = s.id
 LEFT JOIN excluded_series exc
     ON exc.series_id = s.id

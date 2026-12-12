@@ -11,9 +11,9 @@ SELECT
     ) AS rank_in_genre,
     ROUND(AVG(AVG(usr.score)) OVER (PARTITION BY g.id), 2) AS genre_avg_score
 FROM series_tracker.genres g
-JOIN series_tracker.series_genres sg
+INNER JOIN series_tracker.series_genres sg
     ON sg.genre_id = g.id
-JOIN series_tracker.series s
+INNER JOIN series_tracker.series s
     ON s.id = sg.series_id
 LEFT JOIN series_tracker.user_series_ratings usr
     ON usr.series_id = s.id
