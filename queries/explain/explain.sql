@@ -1,6 +1,6 @@
-CREATE INDEX idx_srs_series_date ON series_tracker.series_release_statuses (series_id, effective_date DESC);
-CREATE INDEX idx_usr_series_id ON series_tracker.user_series_ratings (series_id);
-CREATE INDEX idx_series_not_hidden ON series_tracker.series (id) WHERE is_hidden = false;
+CREATE INDEX idx_srs_series_date ON series_tracker.series_release_statuses (series_id, effective_date DESC, created_at DESC, id DESC);
+CREATE INDEX idx_usr_series_id ON series_tracker.user_series_ratings (series_id) INCLUDE (score);
+CREATE INDEX idx_series_not_hidden ON series_tracker.series (id) INCLUDE (title, release_date) WHERE is_hidden = false;
 
 EXPLAIN ANALYZE WITH latest_release_status AS (
     SELECT DISTINCT ON (srs.series_id)
@@ -11,7 +11,7 @@ EXPLAIN ANALYZE WITH latest_release_status AS (
     FROM series_tracker.series_release_statuses srs
     JOIN series_tracker.release_statuses rs
         ON rs.id = srs.release_status_id
-    ORDER BY srs.series_id, srs.effective_date desc
+    ORDER BY srs.series_id, srs.effective_date DESC, srs.created_at DESC, srs.id DESC
 ),
 series_rating_stats AS (
     SELECT
@@ -35,4 +35,3 @@ LEFT JOIN series_rating_stats srs_stats
     ON srs_stats.series_id = s.id
 WHERE s.is_hidden = false
 ORDER BY avg_score DESC, s.id;
-
