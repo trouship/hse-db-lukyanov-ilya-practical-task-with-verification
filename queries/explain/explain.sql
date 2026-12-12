@@ -5,7 +5,7 @@ CREATE INDEX idx_srs_series_date ON series_tracker.series_release_statuses (seri
 CREATE INDEX idx_usr_series_id ON series_tracker.user_series_ratings (series_id) INCLUDE (score);
 CREATE INDEX idx_series_not_hidden ON series_tracker.series (id) INCLUDE (title, release_date) WHERE is_hidden = false;
 
--- name: Сериалы с оценками пользователями и текущим статусом
+-- name: Сериалы с оценками пользователей и текущим статусом
 EXPLAIN ANALYZE WITH latest_release_status AS (
     SELECT DISTINCT ON (srs.series_id)
         srs.series_id,
