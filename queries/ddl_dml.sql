@@ -125,7 +125,7 @@ CREATE TABLE series_tracker.series_credits (
     character_name varchar(200),
     billing_order integer NOT NULL DEFAULT 1
         CHECK (billing_order > 0),
-    UNIQUE (series_id, person_id, credit_role_id, character_name)
+    UNIQUE NULLS NOT DISTINCT (series_id, person_id, credit_role_id, character_name)
 );
 
 CREATE TABLE series_tracker.user_series_watch_statuses (
@@ -153,7 +153,7 @@ CREATE TABLE series_tracker.series_release_statuses (
     release_status_id bigint NOT NULL REFERENCES series_tracker.release_statuses(id),
     effective_date date NOT NULL,
     created_at timestamptz NOT NULL DEFAULT now(),
-    UNIQUE (series_id, release_status_id, effective_date)
+    UNIQUE (series_id, effective_date)
 );
 
 CREATE TABLE series_tracker.series_relations (
